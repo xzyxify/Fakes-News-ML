@@ -1,0 +1,92 @@
+<!Doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAKE DETECTION</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class="container">
+        <div class = "sidebar">
+            <ul>
+
+                <li>
+                    <a href="home.html" class="nav-link">Home
+                        <span class="item-icon">
+                            <i class='bx bxs-home'></i>
+                        </span>
+                        <span class ="item-txt">Home</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href ="index.html" class="nav-link">
+                        <span class=""item-icon">
+                            <i class='bx bxs-info-circle'></i>
+                        </span>
+                        <span class="item-txt">Fake Detection</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contact.html" class="nav-link">
+                        <span class="item-icon">
+                            <i class='bx bxs-contact'></i>
+                        </span>
+                        <span class="item-txt">Contact</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <header>
+        <h1>Welcome to My Web Page</h1>
+    </header>
+    
+    
+    <div class ="main">
+            <h1>Fake Detection</h1>
+        <p> Hello This is my  mini project about Machine Learning that is Fake News Detection(This is an early project)</p>
+        <form action="">
+            <Label for="Phere">Put your News Here</Label><br>
+            <textarea id="Phere" name="Phere" rows="4" cols="50" placeholder="Enter your news here..."></textarea><br>
+            <input type="file">
+            <br>
+                <input type="submit" value="Submit">
+
+
+        </form>
+            <div id="result">
+                <label for="result">Result:</label>
+                <span id="prediction"></span>
+            </div>
+            <script>
+            document.querySelector('form').onsubmit = async function(e) {
+                e.preventDefault();
+                const text = document.getElementById('Phere').value.trim();
+                // ถ้าเป็นคำเดี่ยวๆ (ไม่มีช่องว่าง)
+                if (text.split(' ').length === 1) {
+                    document.getElementById('prediction').innerText = 'กรุณากรอกประโยคหรือข่าวที่สมบูรณ์';
+                    return;
+                }
+                // ส่งข้อมูลข่าวไปยัง FastAPI
+                const response = await fetch('http://localhost:5000/predict', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ news: text })
+                });
+                const result = await response.json();
+                let label = "Fake";
+                if (result.prediction && result.prediction[0] >= 0.5) {
+                    label = "True";
+                }
+                document.getElementById('prediction').innerText = `${result.prediction[0]} (${label})`;
+            };
+            </script>
+    </div>
+    
+<!-- 10/09/2568 // 20.18-->
+</body>
+</html>
