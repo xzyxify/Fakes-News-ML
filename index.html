@@ -7,15 +7,19 @@
     <link rel="stylesheet" href="style.css">
 
 </head>
-<body>
+<body class="index_body">
     <div class="container">
         <div class = "sidebar">
             <ul>
-
                 <li>
-                    <a href="home.html" class="nav-link">Home
+                    <span class="item-icon">
+                        ⚙️
+                    </span>
+                </li>
+                <li>
+                    <a href="home.html" class="nav-link">
                         <span class="item-icon">
-                            <i class='bx bxs-home'></i>
+                            🏠
                         </span>
                         <span class ="item-txt">Home</span>
                     </a>
@@ -23,8 +27,8 @@
 
                 <li>
                     <a href ="index.html" class="nav-link">
-                        <span class=""item-icon">
-                            <i class='bx bxs-info-circle'></i>
+                        <span class="item-icon">
+                            ℹ️
                         </span>
                         <span class="item-txt">Fake Detection</span>
                     </a>
@@ -33,7 +37,7 @@
                 <li>
                     <a href="contact.html" class="nav-link">
                         <span class="item-icon">
-                            <i class='bx bxs-contact'></i>
+                            📞
                         </span>
                         <span class="item-txt">Contact</span>
                     </a>
@@ -41,23 +45,33 @@
             </ul>
         </div>
     </div>
-    <header>
-        <h1>Welcome to My Web Page</h1>
-    </header>
+
     
     
     <div class ="main">
-            <h1>Fake Detection</h1>
-        <p> Hello This is my  mini project about Machine Learning that is Fake News Detection(This is an early project)</p>
-        <form action="">
-            <Label for="Phere">Put your News Here</Label><br>
-            <textarea id="Phere" name="Phere" rows="4" cols="50" placeholder="Enter your news here..."></textarea><br>
-            <input type="file">
-            <br>
-                <input type="submit" value="Submit">
+        <div class="main-heading">
+            <h1>Fake News Detection</h1>
+            <p> Hello This is my  mini project about Machine Learning that is Fake News Detection(This is an early project)</p>
+        </div>
+        <div class="main-content">
+            <form action="">
 
+                <div class="inputbox">
+                    <input id ="Phere"type="text" placeholder="Put your News Here" name="text" class="input">
+                </div>
 
-        </form>
+            <br class = "submit">
+                <input type="file">
+                
+            </br>
+            <div class="submit">
+                <button>
+                    <span>submit</span>
+                </button>
+            </div>
+            </form>
+        </div>
+
             <div id="result">
                 <label for="result">Result:</label>
                 <span id="prediction"></span>
@@ -87,6 +101,5 @@
             </script>
     </div>
     
-<!-- 10/09/2568 // 20.18-->
 </body>
 </html>

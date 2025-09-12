@@ -4,27 +4,75 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contact_style.css">
 
 </head>
-<body>
-    <div class="navbar">
-        <button onclick="menu.hidden^=1">=</button>
-            <ul id="menu" hidden>
-                <li><a href="home.html">Home</a></li>
-                <li><a href="index.html">Fake Detection</a></li>
-                <li><a href="contact.html">Contact</a></li>
+<body class="contact_body">
+   <div class="container">
+        <div class = "sidebar">
+            <ul>
+                <li>
+                    <span class="item-icon">
+                        ⚙️
+                    </span>
+                </li>
+                <li>
+                    <a href="home.html" class="nav-link">
+                        <span class="item-icon">
+                            🏠
+                        </span>
+                        <span class ="item-txt">Home</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href ="index.html" class="nav-link">
+                        <span class="item-icon">
+                            ℹ️
+                        </span>
+                        <span class="item-txt">Fake Detection</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contact.html" class="nav-link">
+                        <span class="item-icon">
+                            📞
+                        </span>
+                        <span class="item-txt">Contact</span>
+                    </a>
+                </li>
             </ul>
+        </div>
     </div>
-    <div class="contact_Head">
+
+    <div class="contact_page">
+        <div class="contact_heading">
+            <h1>Contact</h1>
+        </div>
         <H1>Contact Us</H1>
-        <div class="Contact_main">
+        <div class="Contact_content">
             <form>
-                <label for="email">Email</label><br>
-                <input type="email" id="email" name="email" placeholder="Enter Your Email"><br>
-                <label for="what">what u want</label><br>
-                <textarea id="want" name="want" rows="4" cols="50" placeholder="what u want us to do?"></textarea><br>
-                <input type="submit" value="submit">
+                <div class="input-group">
+                    <label class="label">Email address</label>
+                    <input autocomplete="off" name="Email" id="Email" class="input" type="email">
+                    <div>
+                        
+                    </div>
+                </div><br>
+
+                <div class="want">
+                    <!-- From Uiverse.io by JayRamoliya --> 
+                    <input placeholder="What can we help you?" class="input-style" type="text">
+
+                </div>
+
+                <div class="submit">
+                <button>
+                    <span>submit</span>
+                </button>
+            </div>
+                
             </form>
              
         </div>

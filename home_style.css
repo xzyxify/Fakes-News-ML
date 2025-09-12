@@ -1,0 +1,21 @@
+.home_heading{
+    background-color: #58B19F;
+    color: black;
+    border: none;
+    width: 100vw;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    text-align: center;
+    padding: 10px 0;
+}
+
+.home_body{
+    background-color: #2C3A47;
+    color: white;
+    font-family: sans-serif;
+    margin-top: 100px; /* ปรับตามความสูงของ home_heading */
+    text-align: center;
+    padding: 20px;
+}

@@ -5,26 +5,76 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="home_style.css">
 </head>
-<body>
-    <div class="navbar">
-        <button onclick="menu.hidden^=1">=</button>
-            <ul id="menu" hidden>
-                <li><a href="home.html">Home</a></li>
-                <li><a href="index.html">Fake Detection</a></li>
-                <li><a href="contact.html">Contact</a></li>
+
+<body class= "home_body">
+    <div class="container">
+        <div class = "sidebar">
+            <ul>
+                <li>
+                    <span class="item-icon">
+                        ⚙️
+                    </span>
+                </li>
+                <li>
+                    <a href="home.html" class="nav-link">
+                        <span class="item-icon">
+                            🏠
+                        </span>
+                        <span class ="item-txt">Home</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href ="index.html" class="nav-link">
+                        <span class="item-icon">
+                            ℹ️
+                        </span>
+                        <span class="item-txt">Fake Detection</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contact.html" class="nav-link">
+                        <span class="item-icon">
+                            📞
+                        </span>
+                        <span class="item-txt">Contact</span>
+                    </a>
+                </li>
             </ul>
-    </div>
-    <div class="home_page">
-        <h1>Home</h1>
-        <h2>About Us</h2>
-        <div>
-            <p>Welcome to our website! We are dedicated to providing the best service possible. Our team is here to assist you with any inquiries you may have.</p>
-            <p>Feel free to explore our site and learn more about what we offer.</p>
-            <div>
-                <button onclick="location.href='index.html'">Next</button>
-            </div>
         </div>
     </div>
+
+    <div class="home_page">
+        <div class="home_heading">
+            <h1>Home</h1>
+            
+        </div>
+
+        <div class="home_content">
+            <h2>
+                About Us
+            </h2>
+
+            <p>
+                Welcome to our website! We are dedicated to providing the best service possible. Our team is here to assist you with any inquiries you may have.
+            </p>
+            <p>
+                Feel free to explore our site and learn more about what we offer.
+            </p>
+            
+            <div class="home_button">
+               <!-- From Uiverse.io by abrahamcalsin --> 
+                    <button onclick="location.href='index.html'">
+                    <span>Next</span>
+                    </button>
+
+
+        </div>
+
+    </div>
+
 </body>
 </html>
