@@ -102,7 +102,7 @@ li:hover{
 }
 
 .input-group:hover .label, .input:focus {
-  color: #ffffff;
+  color: #000000;
 }
 
 
